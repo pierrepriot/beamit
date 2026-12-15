@@ -159,8 +159,8 @@ $o = new BeamIt();
 
 require_once 'vendor/autoload.php';
 
-$loader = new Twig_Loader_Filesystem('twig');
-$twig = new Twig_Environment($loader, array(
+$loader = new \Twig\Loader\FilesystemLoader('twig');
+$twig = new \Twig\Environment($loader, array(
     //'cache' => 'cache',
 	'cache' => false
 ));
