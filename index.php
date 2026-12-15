@@ -64,6 +64,7 @@ class BeamIt
 	// and loads configuration 
 	private function loadConf(){		
 		if ($this->slug=='index'	|| $this->slug=='index.json'	|| $this->slug=='sitemap.xml'){ // home page, load all config files, or digest conf
+			$this->conf = new stdClass(); // PHP 8: no more implicit object creation from null
 			$this->conf->catalog=array();
 			foreach (glob('./conf/*.yml') as $filename) {
 				if (!preg_match('/global\.yml$/si', $filename)){
